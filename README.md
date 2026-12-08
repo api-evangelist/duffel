@@ -89,11 +89,36 @@ Everything profiled for Duffel is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Duffel Webhooks](https://apis.io/asyncapis/duffel/duffel-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Duffel Agentic Access](https://apis.io/agentic-access/duffel/duffel-agentic-access/)
+
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [CreateOfferRequest](https://apis.io/schemas/duffel/duffel-create-offer-request/)
+- [CreateOrder](https://apis.io/schemas/duffel/duffel-create-order/)
+- [CreatePayment](https://apis.io/schemas/duffel/duffel-create-payment/)
+- [CreateWebhook](https://apis.io/schemas/duffel/duffel-create-webhook/)
+- [OfferRequestResponse](https://apis.io/schemas/duffel/duffel-offer-request-response/)
+- [OfferResponse](https://apis.io/schemas/duffel/duffel-offer-response/)
+- [OrderResponse](https://apis.io/schemas/duffel/duffel-order-response/)
+- [StaysSearch](https://apis.io/schemas/duffel/duffel-stays-search/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Duffel Context](https://apis.io/jsonld/duffel/duffel-context/)
 
 #### Collections (11)
 
@@ -110,6 +135,12 @@ Postman and Open Collection request collections.
 - [Duffel Ancillaries Seat Maps API](https://apis.io/collections/duffel/open-duffel-seat-maps-api/)
 - [Duffel Ancillaries Stays API](https://apis.io/collections/duffel/open-duffel-stays-api/)
 - [Duffel Ancillaries Webhooks API](https://apis.io/collections/duffel/open-duffel-webhooks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Duffel API Rules](https://apis.io/rules/duffel/duffel-rules/)
 
 #### Security (3)
 
@@ -143,23 +174,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://duffel.com)
 - [Documentation](https://duffel.com/docs)
+- [Getting started](https://duffel.com/docs/guides/getting-started-with-flights)
+- [Pricing](https://duffel.com/pricing)
+- [Support](https://help.duffel.com)
 - [Blog](https://duffel.com/blog)
+- [Security](https://duffel.com/security)
+- [Trust centre](https://trust.duffel.com/)
+- [Terms of service](https://duffel.com/terms)
+- [Privacy policy](https://duffel.com/privacy-policy)
 - [GitHub](https://github.com/duffelhq)
 
 ## API Evangelist rating
 
-**Kin Score 25.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 45.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 49.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -182,6 +220,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.1** — Payments
 
